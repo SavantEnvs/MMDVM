@@ -1,0 +1,9 @@
+project: savantenvs/MMDVM
+target: dmr-dmo-rx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dmr-dmo-rx/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/mmdvm_dmr_dmo_rx @@
+    afl: true
+    timeout: 10

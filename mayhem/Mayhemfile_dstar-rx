@@ -1,0 +1,9 @@
+project: savantenvs/MMDVM
+target: dstar-rx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dstar-rx/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/mmdvm_dstar_rx @@
+    afl: true
+    timeout: 10
