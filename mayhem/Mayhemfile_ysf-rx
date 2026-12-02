@@ -1,0 +1,9 @@
+project: savantenvs/MMDVM
+target: ysf-rx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ysf-rx/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/mmdvm_ysf_rx @@
+    afl: true
+    timeout: 10
